@@ -1,0 +1,82 @@
+PROJECT: AI-Powered Private Equity Operating System
+GOAL: First customer at $25K+/month in 60 days
+CUSTOMER: PE firms buying, growing, and selling companies
+
+TECH STACK
+Backend: Python 3.11 + FastAPI + PostgreSQL + Redis
+AI: OpenAI GPT-4o + Anthropic Claude 3.5 + LangChain
+Frontend: React 18 + TypeScript + Recharts + TailwindCSS
+Deploy: Replit with autoscale
+
+4 CORE MODULES
+1. ACQUISITION ENGINE
+Deal Sourcing Bot (runs every 6h): Scrapes News API + Crunchbase for acquisition targets
+
+AI Scoring (0-100): GPT-4 evaluates growth, financials, market fit → alerts if score >75
+
+Due Diligence: Upload PDFs → auto-extract financials → generate investment thesis
+
+DCF Valuation: 5-10 year projections, WACC calc, sensitivity analysis, Excel export
+
+2. GROWTH ENGINE
+Portfolio Dashboard: Real-time KPIs, health scores, alerts for 10+ companies
+
+Financial Models: 3-statement, budget vs actual, value creation tracker
+
+AI Agents: Find cost savings, growth opportunities, risks → quantified EBITDA impact
+
+Auto Reports: Monthly portfolio review, quarterly LP report (PDF/PPT export)
+
+3. EXIT ENGINE
+Timing AI: Tracks market multiples, company readiness (0-100) → predicts optimal exit window
+
+Buyer Matching: Ranks strategic buyers, likelihood scores, expected valuations
+
+CIM Generator: AI creates 50-80 page Confidential Information Memorandum
+
+Process Tracker: Data room, Q&A, bid comparison, returns modeling
+
+4. CHAT INTERFACE
+ChatGPT-style sidebar for everything:
+"Find SaaS companies in healthcare Series B last 6 months"
+"Build DCF for Company X at 12% WACC"
+"Which portfolio companies underperforming?"
+"Generate quarterly LP report"
+
+DATABASE (PostgreSQL)
+sql
+users: id, email, password_hash, role, subscription_tier, created_at
+target_companies: id, name, industry, revenue_estimate, ai_score, score_reasoning, status
+portfolio_companies: id, name, acquisition_date, current_revenue, health_score, exit_readiness
+financial_statements: id, company_id, statement_type, period_end, revenue, ebitda, cash_flow
+financial_models: id, company_id, model_type, assumptions, projections, excel_url
+notifications: id, user_id, type, severity, message, read
+API ENDPOINTS
+text
+POST /api/auth/register, /api/auth/login
+GET /api/targets, /api/targets/:id
+POST /api/targets/score
+GET /api/portfolio, /api/portfolio/:id
+POST /api/models/dcf, /api/models/lbo
+GET /api/models/:id/excel
+POST /api/chat
+BACKGROUND JOBS (Celery)
+python
+deal_sourcing_job() # Every 6h: scrape companies, score with GPT-4, alert
+portfolio_monitoring_job() # Hourly: check thresholds, update health scores
+AI AGENTS (LangChain)
+python
+FINANCIAL_ANALYST_AGENT = {
+  tools: [ratio_calculator, trend_analyzer, benchmark],
+  prompt: "Analyze financials and generate insights"
+}
+
+DCF_VALUATION_AGENT = {
+  tools: [fcf_projector, wacc_calculator, terminal_value],
+  prompt: "Build DCF with sensitivity analysis"
+}
+
+PORTFOLIO_MONITOR_AGENT = {
+  tools: [variance_analyzer, alert_generator],
+  prompt: "Monitor companies, flag issues"
+}

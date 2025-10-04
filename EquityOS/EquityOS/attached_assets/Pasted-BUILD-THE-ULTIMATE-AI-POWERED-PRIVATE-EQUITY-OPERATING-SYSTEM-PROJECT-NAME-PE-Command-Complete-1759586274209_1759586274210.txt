@@ -1,0 +1,820 @@
+BUILD THE ULTIMATE AI-POWERED PRIVATE EQUITY OPERATING SYSTEM
+
+PROJECT NAME: PE Command - Complete Intelligence Platform for Buy-Grow-Sell Companies
+
+===== EXECUTIVE MISSION =====
+
+Build the ONLY platform private equity firms and holding companies need to dominate 
+their entire investment lifecycle: finding companies to buy, growing them with AI-powered 
+insights, and timing exits for maximum returns. This system combines autonomous deal 
+sourcing, comprehensive financial modeling, real-time portfolio intelligence, and exit 
+optimization into one unified AI operating system.
+
+MARKET POSITIONING: Replace 10+ disconnected tools + analyst teams with one AI brain
+TARGET CUSTOMERS: PE firms, holding companies, family offices buying and selling businesses
+BUSINESS MODEL: $25K-100K/month SaaS + $50K-150K implementation fees
+CUSTOMER VALUE: Save $500K-1M annually, increase deal flow 5x, improve exits 15-25%
+MVP GOAL: First paying customer at $100K+ ARR in 60 days
+
+===== COMPREHENSIVE TECH STACK =====
+
+BACKEND INFRASTRUCTURE:
+- Python 3.11+ with FastAPI (async/await for real-time performance)
+- PostgreSQL 15 with TimescaleDB extension (time-series financial data)
+- Redis for caching, real-time data, and task queues
+- Celery + RabbitMQ for distributed background jobs
+
+AI/ML POWERHOUSE:
+- OpenAI GPT-4o (financial analysis, conversation, reasoning)
+- Anthropic Claude 3.5 Sonnet (complex financial document analysis)
+- LangChain with custom financial tools (agent orchestration)
+- Prophet by Facebook (time-series forecasting)
+- XGBoost (predictive financial modeling)
+- scikit-learn (ML models for scoring and classification)
+
+FINANCIAL & DATA PROCESSING:
+- pandas + numpy (financial calculations)
+- openpyxl + xlsxwriter (Excel model generation with formulas)
+- PyPDF2 + pdfplumber (PDF financial statement extraction)
+- Beautiful Soup + Selenium (web scraping for company data)
+
+FRONTEND EXPERIENCE:
+- React 18 with TypeScript
+- Recharts + D3.js (advanced financial visualizations)
+- AG Grid Enterprise (complex financial data tables)
+- ShadCN UI + Tailwind CSS (beautiful components)
+- Framer Motion (smooth animations)
+
+REAL-TIME CAPABILITIES:
+- WebSocket connections for live data streaming
+- Redis Pub/Sub for event broadcasting
+
+INTEGRATIONS - DATA SOURCES:
+- News API (company news monitoring)
+- Crunchbase API (private company data, funding)
+- Alpha Vantage API (financial market data)
+- SEC EDGAR API (public company filings)
+- LinkedIn API (company and people data)
+
+INTEGRATIONS - BUSINESS TOOLS:
+- QuickBooks API (accounting data)
+- Slack API (team notifications)
+- SendGrid API (email notifications)
+- DocuSign API (document signing)
+
+DEPLOYMENT:
+- Deploy on Replit with autoscaling enabled
+- PostgreSQL on Replit Database
+- Redis on Replit
+
+===== UNIFIED SYSTEM ARCHITECTURE: 4 MAJOR MODULES =====
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODULE 1: ACQUISITION ENGINE - Find Companies to Buy
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AUTONOMOUS DEAL SOURCING AGENTS:
+
+Deal Hunter Agent (Runs every 6 hours automatically):
+- Scrapes Google News API for keywords: "acquired", "funding", "Series A/B/C/D"
+- Monitors Crunchbase API for recently funded companies
+- Tracks SEC EDGAR for new filings
+- Searches LinkedIn for companies with rapid hiring
+
+Company Intelligence Agent:
+- Scrapes company websites for products, team, locations
+- Extracts revenue estimates from news and filings
+- Identifies key executives and board members
+- Maps competitive landscape
+
+AI Scoring Engine (0-100 score):
+- Sends company data to GPT-4 with scoring criteria:
+  * Growth trajectory (30%)
+  * Financial health (25%)
+  * Market position (20%)
+  * Strategic fit (15%)
+  * Team quality (10%)
+- Returns JSON with score, reasoning, highlights, red flags
+- Triggers alert if score > 75
+
+Notification System:
+- Email: "New high-potential target: Company X (Score: 88/100)"
+- Slack message with company card
+- In-app notification
+
+Output: 20-50 new scored companies daily
+
+DUE DILIGENCE SUITE:
+
+Document Intelligence Agent:
+- Upload any PDF: financial statements, CIMs, legal docs
+- AI classifies document type automatically
+- Extracts structured data with 95%+ accuracy
+- Cross-references data for consistency
+
+Financial Statement Analyzer:
+- Auto-detects statement type
+- Maps to standardized GAAP/IFRS taxonomy
+- Calculates 50+ financial ratios
+- Generates historical trend analysis
+- Benchmarks against industry peers
+- Flags anomalies
+
+AI Due Diligence Report Generator:
+- Executive summary
+- Company overview
+- Financial analysis
+- SWOT analysis
+- Red flags
+- Risk assessment
+- Preliminary valuation
+- Go/No-go recommendation
+- Exports to PDF and PowerPoint
+
+VALUATION ENGINE:
+
+DCF Model Builder:
+- Projects 5-10 year financial statements
+- Revenue growth model with AI predictions
+- Expense forecasting
+- Working capital modeling
+- Free cash flow calculation
+- WACC calculation (CAPM method)
+- Terminal value (perpetuity + exit multiple)
+- Sensitivity analysis (2-way tables)
+- Monte Carlo simulation (1,000 scenarios)
+
+Comparable Company Analysis:
+- AI identifies 10-15 comparable companies
+- Pulls current trading multiples
+- Adjusts for differences
+- Applies multiples to target
+
+LBO Analysis:
+- Entry assumptions and debt structure
+- Sources & Uses table
+- Debt paydown schedule
+- Exit assumptions
+- IRR and MOIC calculation
+- Sensitivity analysis
+
+Integrated Output:
+- Weighted average valuation
+- Football field chart
+- Recommendation with target entry price
+
+Investment Thesis Generator:
+- AI synthesizes analysis into 2-page thesis
+- Exports to Word/PDF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODULE 2: GROWTH ENGINE - Grow Portfolio Companies
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+REAL-TIME PORTFOLIO COMMAND CENTER:
+
+Portfolio Dashboard:
+- Grid of company cards showing:
+  * Company logo, name, industry
+  * Revenue with QoQ growth
+  * EBITDA margin
+  * Cash balance and runway
+  * AI Health Score (0-100)
+  * Status indicator (Green/Yellow/Red)
+  * Revenue sparkline
+- Filter by industry, status, ownership
+- Search functionality
+
+Company Deep-Dive View:
+
+Financial Performance Tab:
+- Real-time KPI dashboard
+- Revenue, EBITDA, cash flow metrics
+- Industry-specific KPIs (SaaS: ARR, CAC, LTV, Churn)
+- Interactive charts
+- Financial statements (monthly/quarterly)
+- Variance analysis with AI explanations
+
+Operational Metrics Tab:
+- Headcount by department
+- Customer metrics
+- Product metrics
+- Sales pipeline
+- Marketing performance
+
+AI Insights Tab:
+- Automated analysis and recommendations
+- Prioritized initiatives
+- Expected impact calculations
+
+Benchmarking Tab:
+- Compare to portfolio peers
+- Industry benchmarks
+- Percentile rankings
+- Gap analysis
+
+Risk Dashboard Tab:
+- Active alerts by category
+- Risk score breakdown
+- Mitigation plan status
+
+AUTOMATED FINANCIAL MODELING:
+
+Operating Model Builder:
+- Revenue model (top-down and bottom-up)
+- Expense model with headcount planning
+- Profitability roadmap
+- Cash flow forecasting
+
+Budget vs Actual System:
+- Monthly variance analysis
+- Automatic explanations
+- Rolling 12-month forecast
+- Waterfall charts
+
+Value Creation Tracker:
+- Tracks cost reduction programs
+- Revenue initiatives
+- Quantifies EBITDA impact
+- Gantt chart timeline
+
+3-Statement Financial Model:
+- Integrated P&L, Balance Sheet, Cash Flow
+- Monthly/quarterly/annual granularity
+- Scenario planning
+- Excel export with formulas
+
+AI-POWERED VALUE CREATION AGENTS:
+
+Operational Efficiency Agent:
+- Identifies cost savings opportunities
+- Gross margin optimization
+- Pricing analysis
+- Process automation recommendations
+
+Growth Acceleration Agent:
+- Market expansion opportunities
+- Product expansion analysis
+- Upsell/cross-sell modeling
+- Channel optimization
+
+Synergy Identification Agent:
+- Cross-portfolio synergies
+- Shared services opportunities
+- Combined purchasing power
+- Quantified savings
+
+Risk Mitigation Agent:
+- Continuous risk monitoring
+- Auto-generated mitigation plans
+- Critical risk escalation
+
+PORTFOLIO REPORTING AUTOMATION:
+
+Monthly Portfolio Review (Auto-Generated):
+- Fund overview dashboard
+- Individual company updates
+- Top performers analysis
+- Export to PDF/PowerPoint
+
+Quarterly LP Report (Auto-Generated):
+- Letter from GP
+- Fund performance summary
+- Portfolio company updates
+- Market commentary
+- Professional formatting
+
+Board Packages:
+- Pre-populated board decks
+- Management dashboard
+- Financial review
+- KPI scorecard
+- Exports to PowerPoint
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODULE 3: EXIT ENGINE - Maximize Sale Value
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+EXIT TIMING OPTIMIZATION:
+
+Market Conditions Monitor:
+- Tracks public market multiples daily
+- M&A activity trends
+- Interest rate environment
+- Economic indicators
+- Sector-specific trends
+
+Company Readiness Scorer (0-100):
+- Evaluates exit readiness
+- Financial performance
+- Business quality
+- Growth trajectory
+- Management team strength
+- Identifies preparation gaps
+
+Optimal Exit Window Predictor:
+- ML model analyzing multiple factors
+- Outputs optimal timing
+- Rationale and valuation prediction
+
+Hold vs Sell Analysis:
+- Scenario comparison
+- IRR impact analysis
+- Recommendation with reasoning
+
+BUYER IDENTIFICATION & MATCHING:
+
+Strategic Buyer Database:
+- 500+ potential acquirers per industry
+- M&A history and multiples paid
+- Strategic priorities
+- Acquisition criteria
+- Key decision-makers
+
+AI Buyer Matching Engine:
+- Ranks best potential buyers
+- Strategic fit analysis
+- Ability to pay assessment
+- Transaction likelihood
+- Expected valuation range
+
+Competitive Dynamics Analysis:
+- Identifies buyer urgency factors
+- Timing recommendations
+
+Outreach Strategy Generator:
+- Customized approach plan
+- Sequencing strategy
+- Tailored talking points
+- Relationship mapping
+
+EXIT PREPARATION & EXECUTION:
+
+Data Room Builder:
+- Automatically assembles virtual data room
+- Organizes in standard structure
+- Quality checks for missing documents
+- Access controls
+
+CIM Generator (50-80 pages):
+- Executive summary
+- Company overview
+- Industry analysis
+- Business model deep dive
+- Financial performance
+- Customer analysis
+- Management team
+- Growth opportunities
+- Professional formatting
+
+Management Presentation Builder:
+- 30-40 slide pitch deck
+- All key sections included
+- Exports to PowerPoint
+
+Valuation Support Documentation:
+- DCF model with assumptions
+- Comparable analysis
+- Precedent transactions
+- LBO analysis
+- Synergy analysis
+
+Process Management Dashboard:
+- Tracks buyer interactions
+- Data room access log
+- Q&A tracker
+- Timeline and milestones
+- Bid comparison
+- Deal terms matrix
+
+Exit Financial Modeling:
+- Models various exit scenarios
+- Calculates returns under each
+- Tax implications
+- Sensitivity analysis
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MODULE 4: CONVERSATIONAL AI INTERFACE - ChatGPT for PE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AI FINANCIAL ANALYST CHAT:
+
+Sidebar Chat Window (Always visible):
+- Natural language input box
+- Voice input capability
+- Suggested questions based on context
+
+Sample Queries & Responses:
+
+"Find me SaaS companies in healthcare that raised Series B in last 6 months"
+→ Returns scored list with export options
+
+"Build a DCF valuation for Company X at 12% WACC"
+→ Generates full DCF model in seconds with download link
+
+"Which portfolio companies are underperforming?"
+→ Lists companies with health scores, concerns, and actions
+
+"When should we sell Company Y?"
+→ Provides exit analysis with timing, valuation, and buyer recommendations
+
+"Generate quarterly LP report"
+→ Creates complete report ready for review
+
+Multi-Turn Conversations:
+- Maintains context across questions
+- Can drill down into details
+- Executes complex multi-step analyses
+
+Tool Integration:
+- Schedule meetings
+- Send emails
+- Export data
+- Set up alerts
+
+Explanation Mode:
+- "How did you calculate this?"
+- "What data sources?"
+- "What assumptions?"
+
+Continuous Learning:
+- Learns from user behavior
+- Refines scoring over time
+- Personalizes to each user
+
+===== COMPREHENSIVE DATABASE SCHEMA =====
+
+Create these PostgreSQL tables:
+
+TABLE: users
+- id (UUID primary key)
+- email (VARCHAR unique not null)
+- password_hash (VARCHAR bcrypt)
+- full_name (VARCHAR)
+- role (ENUM: partner/principal/associate/analyst/admin)
+- company_name (VARCHAR)
+- subscription_tier (ENUM: free/starter/professional/enterprise)
+- investment_thesis (JSONB)
+- notification_preferences (JSONB)
+- api_key (VARCHAR unique encrypted)
+- created_at, updated_at (TIMESTAMP)
+
+TABLE: target_companies
+- id (UUID primary key)
+- user_id (UUID foreign key)
+- company_name (VARCHAR not null)
+- website, industry, sub_sector (VARCHAR)
+- headquarters_country, headquarters_city (VARCHAR)
+- founded_year, employee_count (INTEGER)
+- revenue_estimate, revenue_growth_rate (DECIMAL)
+- ebitda_estimate, ebitda_margin, gross_margin (DECIMAL)
+- funding_stage, total_funding_raised (VARCHAR, DECIMAL)
+- last_funding_date (DATE)
+- valuation_estimate (DECIMAL)
+- ai_acquisition_score (INTEGER 0-100)
+- ai_financial_score, ai_growth_score, ai_risk_score (INTEGER)
+- score_reasoning, investment_thesis (TEXT)
+- key_highlights, red_flags (JSONB arrays)
+- comparable_company_ids (JSONB)
+- source, discovered_date, status (VARCHAR, DATE, ENUM)
+- created_at, updated_at (TIMESTAMP)
+
+TABLE: portfolio_companies
+- id (UUID primary key)
+- user_id (UUID foreign key)
+- company_name (VARCHAR not null)
+- acquisition_date (DATE not null)
+- acquisition_price, equity_check_amount (DECIMAL)
+- ownership_percentage (DECIMAL)
+- entry_revenue, entry_ebitda (DECIMAL)
+- entry_revenue_multiple, entry_ebitda_multiple (DECIMAL)
+- current_revenue_ltm, current_ebitda_ltm (DECIMAL)
+- current_cash_balance, current_debt_outstanding (DECIMAL)
+- key_metrics (JSONB for industry-specific KPIs)
+- current_moic, current_irr (DECIMAL)
+- health_score (INTEGER 0-100)
+- risk_level (ENUM: low/medium/high/critical)
+- value_creation_initiatives (JSONB)
+- target_exit_date (DATE)
+- exit_readiness_score (INTEGER 0-100)
+- created_at, updated_at (TIMESTAMP)
+
+TABLE: financial_statements
+- id (UUID primary key)
+- company_id (UUID foreign key)
+- statement_type (ENUM: income_statement/balance_sheet/cash_flow)
+- period_end_date (DATE not null)
+- fiscal_year, fiscal_quarter (INTEGER)
+- currency (VARCHAR default USD)
+- revenue, cogs, gross_profit (DECIMAL)
+- ebitda, operating_income, net_income (DECIMAL)
+- total_assets, total_liabilities, shareholders_equity (DECIMAL)
+- operating_cash_flow, capex, free_cash_flow (DECIMAL)
+- source (VARCHAR)
+- extraction_confidence (DECIMAL 0-1)
+- verified_by_human (BOOLEAN)
+- created_at, updated_at (TIMESTAMP)
+
+TABLE: financial_models
+- id (UUID primary key)
+- company_id (UUID foreign key)
+- user_id (UUID foreign key)
+- model_type (ENUM: 3_statement/dcf/lbo/ma_accretion/operating/scenario)
+- model_name, description (VARCHAR, TEXT)
+- assumptions (JSONB)
+- projections (JSONB)
+- valuation_output (JSONB)
+- returns_metrics (JSONB: irr, moic, payback)
+- sensitivity_analysis (JSONB)
+- excel_file_url (VARCHAR)
+- status (ENUM: draft/review/approved/archived)
+- created_at, updated_at (TIMESTAMP)
+
+TABLE: financial_ratios
+- id (UUID primary key)
+- company_id (UUID foreign key)
+- calculation_date, period_end_date (DATE)
+- current_ratio, quick_ratio, cash_ratio (DECIMAL)
+- gross_margin, ebitda_margin, net_margin (DECIMAL)
+- roe, roa, roic (DECIMAL)
+- debt_to_equity, debt_to_assets, interest_coverage (DECIMAL)
+- asset_turnover, inventory_turnover (DECIMAL)
+- days_sales_outstanding, cash_conversion_cycle (INTEGER)
+- ev_to_revenue, ev_to_ebitda (DECIMAL)
+- revenue_growth_yoy, ebitda_growth_yoy (DECIMAL)
+- created_at (TIMESTAMP)
+
+TABLE: market_data
+- id (UUID primary key)
+- ticker (VARCHAR unique)
+- company_name, industry, sector (VARCHAR)
+- market_cap, enterprise_value, stock_price (DECIMAL)
+- pe_ratio, ev_revenue_multiple, ev_ebitda_multiple (DECIMAL)
+- updated_at (TIMESTAMP)
+
+TABLE: news_mentions
+- id (UUID primary key)
+- company_id (UUID foreign key)
+- title (VARCHAR), summary, url (TEXT)
+- source, author (VARCHAR)
+- published_date (TIMESTAMP)
+- sentiment (ENUM: positive/neutral/negative)
+- sentiment_score (DECIMAL -1 to 1)
+
+TABLE: notifications
+- id (UUID primary key)
+- user_id (UUID foreign key)
+- type (ENUM: new_target/portfolio_alert/exit_signal/covenant_breach)
+- severity (ENUM: low/medium/high/critical)
+- message (TEXT)
+- read (BOOLEAN default false)
+- created_at (TIMESTAMP)
+
+TABLE: documents
+- id (UUID primary key)
+- company_id (UUID foreign key)
+- document_type (VARCHAR)
+- file_url, file_name (VARCHAR)
+- upload_date (TIMESTAMP)
+- extracted_data (JSONB)
+- processed (BOOLEAN)
+
+===== CORE API ENDPOINTS =====
+
+Authentication:
+POST /api/auth/register - Create account
+POST /api/auth/login - Login with JWT
+GET /api/auth/me - Get current user
+
+Deal Sourcing:
+GET /api/targets - List targets with filters
+GET /api/targets/:id - Get target details
+POST /api/targets/score - Score a company
+POST /api/targets/upload-doc - Upload due diligence docs
+
+Portfolio:
+GET /api/portfolio - List portfolio companies
+GET /api/portfolio/:id - Get company details
+PUT /api/portfolio/:id - Update metrics
+GET /api/portfolio/:id/performance - Performance data
+
+Financial Models:
+POST /api/models/dcf - Build DCF model
+POST /api/models/lbo - Build LBO model
+GET /api/models/:id/excel - Download Excel
+POST /api/models/:id/sensitivity - Run sensitivity
+
+Notifications:
+GET /api/notifications - Get notifications
+PUT /api/notifications/:id/read - Mark read
+
+Chat:
+POST /api/chat - Send message to AI
+GET /api/chat/history - Get conversation history
+
+Background Jobs:
+POST /api/admin/run-scraper - Trigger deal sourcing
+GET /api/admin/jobs - Job status
+
+===== BACKGROUND WORKERS (CELERY TASKS) =====
+
+deal_sourcing_job (Scheduled every 6 hours):
+- Call News API and Crunchbase API
+- Score companies with GPT-4
+- Save to database
+- Send notifications for high scores
+
+news_monitoring_job (Scheduled every 2 hours):
+- Search for new mentions of target/portfolio companies
+- Analyze sentiment
+- Alert on negative news
+
+portfolio_monitoring_job (Scheduled hourly):
+- Check all portfolio companies for threshold breaches
+- Generate alerts
+- Update health scores
+
+weekly_report_job (Scheduled Monday 8am):
+- Generate summary email
+- Include top 10 targets
+- Send via SendGrid
+
+===== AI AGENT IMPLEMENTATION WITH LANGCHAIN =====
+
+Create autonomous agents:
+
+1. FINANCIAL ANALYST AGENT
+Tools: [ratio_calculator, trend_analyzer, benchmark_comparator]
+Prompt: "Analyze company financials and generate insights"
+
+2. DCF VALUATION AGENT
+Tools: [fcf_projector, wacc_calculator, terminal_value_estimator]
+Prompt: "Build complete DCF model with sensitivity analysis"
+
+3. LBO MODELING AGENT
+Tools: [debt_structurer, returns_calculator, covenant_checker]
+Prompt: "Model leveraged buyout with optimal structure"
+
+4. RISK ASSESSMENT AGENT
+Tools: [credit_scorer, fraud_detector, compliance_checker]
+Prompt: "Identify and quantify all risks"
+
+5. FORECASTING AGENT
+Tools: [time_series_models, regression_models, scenario_generator]
+Prompt: "Predict next 12 months financials"
+
+6. PORTFOLIO MONITORING AGENT
+Tools: [variance_analyzer, alert_generator, trend_detector]
+Prompt: "Monitor companies and flag issues"
+
+All agents:
+- Use LangChain for orchestration
+- Chain tools together
+- Maintain conversation context
+- Explain reasoning
+
+===== IMPLEMENTATION PRIORITY =====
+
+PHASE 1: CORE INFRASTRUCTURE
+1. Database setup with all tables
+2. User authentication and API framework
+3. File upload system
+4. Basic frontend with routing
+
+PHASE 2: FINANCIAL ANALYSIS FOUNDATION
+1. PDF extraction (financial statements)
+2. Ratio calculation engine
+3. 3-statement model generator
+4. Dashboard displaying financials
+
+PHASE 3: ADVANCED MODELING
+1. DCF valuation engine
+2. LBO model builder
+3. Scenario analysis
+4. Excel export
+
+PHASE 4: AI AGENTS & AUTOMATION
+1. Conversational interface
+2. Autonomous portfolio monitoring
+3. Real-time alerting
+4. Forecasting models
+
+PHASE 5: RISK & REPORTING
+1. Risk scoring engine
+2. Fraud detection
+3. Automated reports
+4. Compliance dashboard
+
+PHASE 6: POLISH & INTEGRATIONS
+1. Mobile-responsive design
+2. QuickBooks/Xero integration
+3. Slack/email notifications
+4. API documentation
+
+===== SUCCESS CRITERIA =====
+
+Financial Accuracy:
+✓ 95%+ accuracy extracting data from PDFs
+✓ DCF valuations within +/-10% of analyst models
+✓ 100% accurate ratio calculations
+✓ Forecasts within +/-5% over 12 months
+
+Performance:
+✓ Financial analysis completed in <2 minutes
+✓ DCF model generated in <10 minutes
+✓ Dashboard loads in <2 seconds
+✓ Alerts delivered within 1 minute
+
+User Impact:
+✓ 70% reduction in modeling time
+✓ 60% reduction in due diligence time
+✓ 5x increase in deal evaluation capacity
+✓ $200K+ annual savings per user
+
+===== USER EXPERIENCE REQUIREMENTS =====
+
+Conversational Interface:
+- ChatGPT-style sidebar
+- Voice input option
+- Auto-complete suggestions
+- Copy/export transcripts
+
+One-Click Actions:
+- "Build DCF Model" button everywhere
+- "Generate Report" exports PDF
+- "Add to Portfolio" one-click import
+- "Export to Excel" downloads model
+
+Mobile Experience:
+- Full functionality on tablets/phones
+- Push notifications
+- Swipe gestures for alerts
+- Voice commands
+- Offline mode for cached data
+
+Visual Design:
+- Dark mode option
+- Color-coded metrics (Green/Yellow/Red)
+- Sparkline charts
+- Traffic light indicators
+- Animated transitions
+
+Collaboration:
+- Tag team members: "@John review this"
+- Shared workspaces
+- Real-time collaborative editing
+- Approval workflows
+- Audit trail
+
+===== DEPLOYMENT & SECURITY =====
+
+Environment Variables:
+- DATABASE_URL
+- REDIS_URL
+- OPENAI_API_KEY
+- ANTHROPIC_API_KEY
+- ALPHA_VANTAGE_API_KEY
+- NEWS_API_KEY
+- CRUNCHBASE_API_KEY
+- QUICKBOOKS_CLIENT_ID and SECRET
+- JWT_SECRET_KEY
+- ENCRYPTION_KEY
+
+Security Features:
+- End-to-end encryption
+- Two-factor authentication
+- Role-based access control
+- SOC 2 compliance
+- GDPR compliant
+- Automated daily backups
+
+===== SAMPLE DATA FOR TESTING =====
+
+Create demo data:
+- 5 target companies with full financials
+- 10 portfolio companies with quarterly data
+- 3 completed models (DCF, LBO, 3-statement)
+- 25 alerts (various severity)
+- 100 public company comparables
+- Demo user: [demo@pecommand.com](mailto:demo@pecommand.com) / Demo123!
+
+===== CODING STANDARDS =====
+
+- Write clean, commented code
+- Use type hints in Python
+- Handle errors gracefully (try/catch)
+- Add logging for debugging
+- Use async/await for I/O operations
+- Optimize database queries
+- Test each feature thoroughly
+
+===== START BUILDING =====
+
+Begin with Phase 1: Set up the infrastructure first.
+Then proceed through each phase systematically.
+Build incrementally - get basic features working before adding complexity.
+Deploy to Replit with a working MVP that can be demoed to customers.
+
+BUILD A FINANCIAL INTELLIGENCE PLATFORM THAT PE FIRMS CAN'T LIVE WITHOUT.
+
+MAKE THIS PROMPT SHORT SO I CAN START BUILDING THE APP IN REPLIT I GOT NO UPGRADE ON REPLIT PACK SO I HAVE LESS CREDIT TO BUILD
